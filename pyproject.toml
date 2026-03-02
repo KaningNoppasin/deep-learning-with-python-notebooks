@@ -1,0 +1,11 @@
+[project]
+name = "deep-learning-with-python-notebooks"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "keras>=3.13.2",
+    "matplotlib>=3.10.8",
+    "tensorflow>=2.20.0",
+]
